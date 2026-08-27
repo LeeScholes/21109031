@@ -1,2 +1,3 @@
-# 21109031
-[21109031]_[DHIOT19B]_TH-1
+Lê Văn Trường 
+Mssv: 21109031
+https://github.com/LeeScholes/21109031/edit/main
